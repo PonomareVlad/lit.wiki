@@ -1,1 +1,1 @@
-Welcome to the lit wiki!
+[How to create new release](https://github.com/PonomareVlad/lit/wiki/How-to-create-new-release)
